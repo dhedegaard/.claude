@@ -5,6 +5,7 @@
 !.gitignore
 !CLAUDE.md
 !settings.json
+!rules
 !statusline-command.sh
 
 # Customizations (skills, custom commands, agents, hooks, output styles)
